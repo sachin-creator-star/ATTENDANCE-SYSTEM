@@ -1,0 +1,133 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+/* GLASS IMAGE */
+.glass-img {
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+/* LOGIN */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 340px;
+  padding: 35px;
+  text-align: center;
+  color: white;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.login-box input {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #2c3e50;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+.btn:hover {
+  background: #1f2d3a;
+  transform: translateY(-2px);
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+.section {
+  padding: 20px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  margin-bottom: 15px;
+}
+
+.banner {
+  height: 150px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+ul li {
+  list-style: none;
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 8px;
+}
+
+table {
+  width: 100%;
+}
+
+td {
+  padding: 10px;
+}
+
+.hidden {
+  display: none;
+}

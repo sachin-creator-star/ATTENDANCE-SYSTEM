@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Attendance Management System</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage" class="login-page">
+  <div class="login-box glass">
+    <img src="https://cdn-icons-png.flaticon.com/512/2995/2995620.png" alt="Login Icon" class="login-img glass-img">
+    <h2>Attendance System</h2>
+
+    <form onsubmit="event.preventDefault(); login();">
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit" class="btn">Login</button>
+    </form>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="dashboard hidden">
+
+  <aside class="sidebar glass">
+    <H3>ATTENDANCE SYSTEM</h3>
+    <button class="btn" onclick="showSection('home')">🏠 Dashboard</button>
+    <button class="btn" onclick="showSection('students')">👨‍🎓 Students</button>
+    <button class="btn" onclick="showSection('attendance')">✅ Attendance</button>
+    <button class="btn" onclick="logout()">🚪 Logout</button>
+  </aside>
+
+  <main class="main">
+
+    <section id="home" class="section glass">
+      <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1" class="glass-img banner" alt="Dashboard Banner">
+      <h2>Dashboard</h2>
+      <p>Total Students: <b id="studentCount">0</b></p>
+    </section>
+
+    <section id="students" class="section glass hidden">
+      <h2>Students</h2>
+      <input id="studentName" placeholder="Add Student">
+      <button class="btn" onclick="addStudent()">Add</button>
+      <ul id="studentList"></ul>
+    </section>
+
+    <section id="attendance" class="section glass hidden">
+      <h2>Mark Attendance</h2>
+      <input type="date" id="attDate">
+      <table>
+        <tbody id="attTable"></tbody>
+      </table>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
